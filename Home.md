@@ -23,6 +23,28 @@ Here are some example scripts
 
 The current commands built into JsonRecipeEdit
 
+* [delete recipe](delete recipe) - remove a crafting recipe
+* [shaped recipe](shaped recipe) - add a new shaped crafting recipe
+* [shapeless recipe](shapeless recipe) - add a new shapeless crafting recipe
+* [register ore](register ore) - register (add) item(s) to a OreDictionary entry
+* [delete furnace](delete furnace) - delete a furnace smelting recipe
+* [add furnace](add furnace) - add a furnace smelting recipe
+* [hide in jei](hide in jei) - hide an item form the JEI ingredient listing
+
 ## JSON Schema
 
-To help pack creators to validate the (possibly long) JSON without loading an entire pack:
+To help pack creators to validate the (possibly long) JSON without loading an entire pack.
+
+The current version can be found at:
+https://raw.githubusercontent.com/ezterry/JsonRecipeEdit/master/util/jsonrecipeedit.schema.json
+
+You can use this to validate your schema using various programs (including intellij)
+
+Some online resources include:
+
+https://jsonschemalint.com/#/version/draft-04/markup/json
+  Paste the schema in the box on the left, and your json in the box on the right and it will turn red if there are
+  any errors
+
+http://jsoneditoronline.org/#/
+  Here you can either import and save the schema, or add the link to the schema, then using the cloud based editor it will warn you of errors real time (note this site is not protected by https and I recommend keeping local backups)
