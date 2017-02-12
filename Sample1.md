@@ -8,6 +8,8 @@ Here is a small demo JSON to make the following tweaks
 * add a furnace recipe to convert rotten flesh to leather
 * add a special pumpkin recipe (shapeless) 1 pumpkin + 2 undeadDrops = a curse of binding pumpkin named "Bumpkin"
 
+To test put the following in "config/jsonrecipeedit.json" and load with the Json Recipe Edit mod installed.
+
 ```
 [
   "** Wood now makes 3 not 4 planks **",
