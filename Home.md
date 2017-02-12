@@ -13,9 +13,9 @@ In addition of the reasons for this mod is to have a simple way of updating reci
 
 The mod is placed into the mods directory, in addition the mod pack creator must put a jsonrecipeedit.json into the config directory.  This json contains the "commands" to run during Minecraft startup to change recipes and other pack features.
 
-## Example scripts
+## Example Json Scripts
 
-Here are some example scripts
+Here are some example scripts (config/jsonrecipeedit.json) to help you get started
 
 [Sample1](Sample1) - a simple vanilla only scripts to test the v0.1 launch
 
@@ -33,7 +33,7 @@ The current commands built into JsonRecipeEdit
 
 ## JSON Schema
 
-To help pack creators to validate the (possibly long) JSON without loading an entire pack.
+To help pack creators to validate the (possibly long) JSON without loading an entire pack, I've provided a JSON schema:
 
 The current version can be found at:
 https://raw.githubusercontent.com/ezterry/JsonRecipeEdit/master/util/jsonrecipeedit.schema.json
@@ -42,9 +42,8 @@ You can use this to validate your schema using various programs (including intel
 
 Some online resources include:
 
-https://jsonschemalint.com/#/version/draft-04/markup/json
-  Paste the schema in the box on the left, and your json in the box on the right and it will turn red if there are
-  any errors
+***http://json-schema.org/*** - This is the main web site of the json schema specification
 
-http://jsoneditoronline.org/#/
-  Here you can either import and save the schema, or add the link to the schema, then using the cloud based editor it will warn you of errors real time (note this site is not protected by https and I recommend keeping local backups)
+***https://jsonschemalint.com/#/version/draft-04/markup/json*** - Paste the schema in the box on the left, and your json in the box on the right and it will turn red if there are any errors
+
+***http://jsoneditoronline.org/#/*** - Here you can either import and save the schema, or add the link to the schema, then using the cloud based editor it will warn you of errors real time (note this site is not protected by https and I recommend keeping local backups)
