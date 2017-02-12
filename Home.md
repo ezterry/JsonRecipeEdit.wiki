@@ -17,7 +17,7 @@ The mod is placed into the mods directory, in addition the mod pack creator must
 
 Here are some example scripts
 
-Sample1 - a simple vanilla only scripts to test the v0.1 launch
+[Sample1](Sample1) - a simple vanilla only scripts to test the v0.1 launch
 
 ## Commands
 
