@@ -13,11 +13,30 @@ In addition of the reasons for this mod is to have a simple way of updating reci
 
 The mod is placed into the mods directory, in addition the mod pack creator must put a jsonrecipeedit.json into the config directory.  This json contains the "commands" to run during Minecraft startup to change recipes and other pack features.
 
-## Example Json Scripts
+## Json Scripts
+
+The json script has a root node of an array "[]", in this array can either be strings (that are ignored as comments) or objects that must be one of the Json Recipe Edit commands.
+
+Thus at a high level the json script in config/jsonrecipeedit.json has the following structure
+```
+   [
+     "** I am a comment **",
+     {
+        command:"<command name here>",
+        <other command parameters>
+     }
+   ]
+```
+note: comments are completely optional but will help you organize the script
+
+The command name determines what command you intend to have executed. Each command has its own set of required and
+optional fields as described in the command documentation, and shown in the sample scripts.
+
+### Examples
 
 Here are some example scripts (config/jsonrecipeedit.json) to help you get started
 
-[Sample1](Sample1) - a simple vanilla only scripts to test the v0.1 launch
+* [Sample1](Sample1) - a simple vanilla only scripts to test the v0.1 launch
 
 ## Commands
 
