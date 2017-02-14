@@ -40,8 +40,10 @@ Here are some example scripts (config/jsonrecipeedit.json) to help you get start
 
 ## Commands
 
+
 The current commands built into JsonRecipeEdit
 
+* [include](include) - Include, and evaluate, an additional Json Script
 * [delete recipe](delete recipe) - remove a crafting recipe
 * [shaped recipe](shaped recipe) - add a new shaped crafting recipe
 * [shapeless recipe](shapeless recipe) - add a new shapeless crafting recipe
