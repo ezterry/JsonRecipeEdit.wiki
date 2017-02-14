@@ -1,6 +1,6 @@
-# Delete Recipe
+# Include
 
-This command loads and evaluates a separate (child) json script.
+This command loads (imports) and evaluates a separate (child) json script.
 This makes it easier to maintain large change sets by splitting it into multiple files.
 
 ## Template
