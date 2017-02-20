@@ -50,6 +50,8 @@ The current commands built into JsonRecipeEdit
 * [register ore](register ore) - register (add) item(s) to a OreDictionary entry
 * [delete furnace](delete furnace) - delete a furnace smelting recipe
 * [add furnace](add furnace) - add a furnace smelting recipe
+* [block drops] (block drops) - Configure what blocks drop when a player breaks a block
+* [virtual command chain] (virtual command chain) - run virtual command block chains
 * [hide in jei](hide in jei) - hide an item form the JEI ingredient listing
 
 ## JSON Schema
