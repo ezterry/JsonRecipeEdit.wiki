@@ -17,3 +17,37 @@ This command removes a crating recipe from the system, this is done by searching
 * command - (required) this specifies the command "delete recipe" 
 * item - (required) this is a list of 1 to 3 elements [item (required),meta (default=0),nbt (default "", and ignored for this command)]
 
+## Example
+
+Here we delete all Furnace crafting recipe, so we can re add it with a custom recipe (with stone walls on the sides)
+
+```json
+[
+  {
+    "command": "delete recipe",
+    "item": [
+      "minecraft:furnace",
+      0
+    ]
+  },
+  {
+    "command": "shaped recipe",
+    "ingredients": {
+      "a": "cobblestone",
+      "b": [
+        "minecraft:cobblestone_wall",
+        0
+      ]
+    },
+    "template": [
+      "aaa",
+      "b b",
+      "aaa"
+    ],
+    "count": 2,
+    "result": [
+      "minecraft:furnace"
+    ]
+  }
+]
+```
