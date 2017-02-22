@@ -7,8 +7,7 @@ This command removes a crating recipe from the system, this is done by searching
     [
       {
         "command": "delete recipe",
-        "item": "<modid>:<itemname>",
-        "meta": 0
+        "item": ["<modid>:<itemname>",0]
       }  
     ]
 ```
@@ -16,6 +15,5 @@ This command removes a crating recipe from the system, this is done by searching
 ## Description
 
 * command - (required) this specifies the command "delete recipe" 
-* item - (required) this specifies the item whose crafting recipes will be removed example "minecraft:wool"
-* meta - (optional) this is either the string "*" to indicate any meta value, or the meta value to match when searching recipes [default=0]
+* item - (required) this is a list of 1 to 3 elements [item (required),meta (default=0),nbt (default "", and ignored for this command)]
 
