@@ -58,9 +58,15 @@ The current commands built into JsonRecipeEdit
 * [batch update](batch update) - update specific items settings in bulk
 * [hide in jei](hide in jei) - hide an item form the JEI ingredient listing
 
+
+## Where to Download
+
+Json Recipe Edit is on curseforge
+https://minecraft.curseforge.com/projects/json-recipe-edit
+
 ## JSON Schema
 
-To help pack creators to validate the (possibly long) JSON without loading an entire pack, I've provided a JSON schema:
+To help Json Script creators ensure their JSON is valid a json schema has been provided including all the built in commands, and parameters.
 
 The current version can be found at:
 https://raw.githubusercontent.com/ezterry/JsonRecipeEdit/master/util/jsonrecipeedit.schema.json
@@ -73,4 +79,4 @@ Some online resources include:
 
 ***https://jsonschemalint.com/#/version/draft-04/markup/json*** - Paste the schema in the box on the left, and your json in the box on the right and it will turn red if there are any errors
 
-***http://jsoneditoronline.org/#/*** - Here you can either import and save the schema, or add the link to the schema, then using the cloud based editor it will warn you of errors real time (note this site is not protected by https and I recommend keeping local backups)
+***http://jsoneditoronline.org/#/*** - Here you can either import and save the schema, or add the link to the schema, then using the cloud based editor it will warn you of errors real time while editing with the json Recipe edit schema selected (note this site is not protected by https and I recommend keeping local backups)
