@@ -54,6 +54,7 @@ The default mode will add blocks based on the weights given directly.  If cobble
 When you break dirt drop sand 100% of the time, but only drop dirt 40% of the time.  Fortune will increase your odds, possibly giving you multiple sand on a drop
 
 ```json
+[
   "**block drops**",
   {
     "command":"block drops",
