@@ -15,8 +15,10 @@ To test put the following in "config/jsonrecipeedit.json" and load with the Json
   "** Wood now makes 3 not 4 planks **",
   {
     "command": "delete recipe",
-    "item": "minecraft:planks",
-    "meta": "*"
+    "item": [
+      "minecraft:planks",
+      "*"
+    ]
   },
   {
     "command": "shapeless recipe",
@@ -125,27 +127,43 @@ To test put the following in "config/jsonrecipeedit.json" and load with the Json
       ],
       "u": "undeadDrops"
     },
-    "template":["uuu","ddd","ddd"],
-    "count":6,
+    "template": [
+      "uuu",
+      "ddd",
+      "ddd"
+    ],
+    "count": 6,
     "mirrored": false,
-    "result":["minecraft:mycelium"]
+    "result": [
+      "minecraft:mycelium"
+    ]
   },
   "** Disable charcoal (from furnace) **",
   {
     "command": "delete furnace",
-    "item": "minecraft:coal",
-    "meta": 1
+    "item": [
+      "minecraft:coal",
+      1
+    ]
   },
   "** Now that we can't make charcoal, remove it from JEI **",
   {
-    "command":"hide in jei",
-    "item":["minecraft:coal",1]
+    "command": "hide in jei",
+    "item": [
+      "minecraft:coal",
+      1
+    ]
   },
   "** Rotten flesh to leather **",
   {
     "command": "add furnace",
-    "input": ["minecraft:rotten_flesh","*"],
-    "output": ["minecraft:leather"]
+    "input": [
+      "minecraft:rotten_flesh",
+      "*"
+    ],
+    "output": [
+      "minecraft:leather"
+    ]
   },
   "** Troll Pumpkin (unbinding + craftable) **",
   {
@@ -155,8 +173,8 @@ To test put the following in "config/jsonrecipeedit.json" and load with the Json
         "minecraft:pumpkin",
         0
       ],
-      "b":"undeadDrops",
-      "c":"undeadDrops"
+      "b": "undeadDrops",
+      "c": "undeadDrops"
     },
     "count": 1,
     "result": [
