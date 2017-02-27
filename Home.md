@@ -56,6 +56,7 @@ The current commands built into JsonRecipeEdit
 * [edit block](edit block) - Edit the properties of an in game block
 * [edit item](edit item) - Edit the properties of an in game item
 * [batch update](batch update) - update specific items settings in bulk
+* [anvil craft recipe](anvil craft recipe) - add a crafting recipe to the anvil
 * [hide in jei](hide in jei) - hide an item form the JEI ingredient listing
 
 
