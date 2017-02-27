@@ -7,7 +7,8 @@ This command removes a crating recipe from the system, this is done by searching
     [
       {
         "command": "delete recipe",
-        "item": ["<modid>:<itemname>",0]
+        "item": ["<modid>:<itemname>",0],
+        "count": -1
       }  
     ]
 ```
@@ -16,6 +17,7 @@ This command removes a crating recipe from the system, this is done by searching
 
 * command - (required) this specifies the command "delete recipe" 
 * item - (required) this is a list of 1 to 3 elements [item (required),meta (default=0),nbt (default "", and ignored for this command)]
+* count - (optional) if included and not set to -1: this will additionally filter the item specified, to removing only the crafts that return count items per craft.  (omit to remove all crafts for the item)
 
 ## Example
 
