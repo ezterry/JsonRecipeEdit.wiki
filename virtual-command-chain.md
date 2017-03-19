@@ -37,6 +37,7 @@ Note: multiple chains may use the same trigger
  * "%<ticks>" run ever <ticks> ticks (example "%20" will run once a second
  * "=<tag>" run if the <tag> is set
  * "!<tag>" run if the <tag> is cleared
+ * "?<odds>" based on a random number there is a 1 in odds chance this will run, otherwise it will not
 * log: (optional) log command output if true, otherwise stay silent (default: false)  
 * name: (optional) name of the chain, useful for debugging, and shown if you use /say default CommandChain
 * chain: (required) a list of minecraft commands to be run in order, if one fails, the chain will return not continue on.
