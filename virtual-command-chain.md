@@ -45,3 +45,14 @@ Note: multiple chains may use the same trigger
 ## Examples
 
 [Starting Inventory](https://gist.github.com/ezterry/26fb07d361435fa76d75177fe9e43e66) - use this template to give your players items on their first login
+
+## New mod provided commands
+
+the "/jsonRecipeEdit" provides various helper commands to extend the chain functionality.  (in most cases chains and command blocks will call this but it can be also used for admin based shortcuts)
+
+* /jsonRecipeEdit set <tagname>: if not already set, set the tag <tagname> and call chains "OnSet: <tagname>"
+* /jsonRecipeEdit clear <tagname>:  if already set, clear the tag <tagname> and call chains "OnClear: <tagname>"
+* /jsonRecipeEdit test <tagname>: get the current state of a tag (succeed if set, fail otherwise)
+* /jsonRecipeEdit list: give a list of all the currently set tags (anything not listed is not set)
+* /jsonRecipeEdit run <chainname>: call chains "Run: <chainname>"
+* /jsonRecipeEdit runone <chainone> <chaintwo> ...: when more than 1 chain is provided, pick one of <chainone>, <chaintwo>, ect and call that chain "Run: <chain?>" on it (same as the run command for the randomly chosen chain name, the reset will not be called)
