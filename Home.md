@@ -44,21 +44,21 @@ Here are some example scripts (config/jsonrecipeedit.json) to help you get start
 The current commands built into JsonRecipeEdit
 
 * [include](include) - Include, and evaluate, an additional Json Script
-* [delete recipe](delete recipe) - remove a crafting recipe
-* [shaped recipe](shaped recipe) - add a new shaped crafting recipe
-* [shapeless recipe](shapeless recipe) - add a new shapeless crafting recipe
-* [register ore](register ore) - register (add) item(s) to a OreDictionary entry
-* [delete furnace](delete furnace) - delete a furnace smelting recipe
-* [add furnace](add furnace) - add a furnace smelting recipe
-* [block drops] (block drops) - Configure what blocks drop when a player breaks a block
-* [virtual command chain] (virtual command chain) - run virtual command block chains
-* [add fuel item](add fuel item) - make an item a furnace fuel
-* [edit block](edit block) - Edit the properties of an in game block
-* [edit item](edit item) - Edit the properties of an in game item
-* [batch update](batch update) - update specific items settings in bulk
-* [anvil craft recipe](anvil craft recipe) - add a crafting recipe to the anvil
-* [tool crafting](tool crafting) - Shapeless tool crafting (uses the tool durability)
-* [hide in jei](hide in jei) - hide an item form the JEI ingredient listing
+* [delete recipe](delete-recipe) - remove a crafting recipe
+* [shaped recipe](shaped-recipe) - add a new shaped crafting recipe
+* [shapeless recipe](shapeless-recipe) - add a new shapeless crafting recipe
+* [register ore](register-ore) - register (add) item(s) to a OreDictionary entry
+* [delete furnace](delete-furnace) - delete a furnace smelting recipe
+* [add furnace](add-furnace) - add a furnace smelting recipe
+* [block drops] (block-drops) - Configure what blocks drop when a player breaks a block
+* [virtual command chain] (virtual-command-chain) - run virtual command block chains
+* [add fuel item](add-fuel-item) - make an item a furnace fuel
+* [edit block](edit-block) - Edit the properties of an in game block
+* [edit item](edit-item) - Edit the properties of an in game item
+* [batch update](batch-update) - update specific items settings in bulk
+* [anvil craft recipe](anvil-craft-recipe) - add a crafting recipe to the anvil
+* [tool crafting](tool-crafting) - Shapeless tool crafting (uses the tool durability)
+* [hide in jei](hide-in-jei) - hide an item form the JEI ingredient listing
 
 
 ## Where to Download
