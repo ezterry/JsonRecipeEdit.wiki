@@ -29,7 +29,7 @@ This command lets you edit the drops (items) that appear when you break a block 
 * droporiginal - (optional) keep the items the block has already dropped (default true) if you want to block built in drops set this to false
 * dropone - (optional) If true we will run in "Drop One" mode vs the "default" mode  (default false)
 * fortunemultiplier - (optional) in default mode, all item weights will be multiplied by this figure for each level of fortune the player's tool has, set to "1.0" to make fortune not apply. (default 1.1)
-* dropchance - This is the MC built in drop chance if set <0 we use the default chance for the block, otherwise we use the provided value: In most cases you can either leave this the default (-1) or set it to 1.0, return all blocks.
+* dropchance - (optional) This is the MC built in drop chance if set <0 we use the default chance for the block, otherwise we use the provided value: In most cases you can either leave this the default (-1) or set it to 1.0, return all blocks.
 * drops - (required)This contains 3 sub items:
  * count - (optional) number of items in this child stack
  * item - (required) this is the item to return count of, and is defined in an array of 1 - 3 items:
