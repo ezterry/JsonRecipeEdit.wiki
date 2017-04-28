@@ -56,3 +56,4 @@ the "/jsonRecipeEdit" provides various helper commands to extend the chain funct
 * /jsonRecipeEdit list: give a list of all the currently set tags (anything not listed is not set)
 * /jsonRecipeEdit run <chainname>: call chains "Run: <chainname>"
 * /jsonRecipeEdit runone <chainone> <chaintwo> ...: when more than 1 chain is provided, pick one of <chainone>, <chaintwo>, ect and call that chain "Run: <chain?>" on it (same as the run command for the randomly chosen chain name, the reset will not be called)
+* /jsonRecipeEdit runin <radius> <chainname>: call chains "Run: <chainname>" at the current location (if radius is 0) or a random location in the cube radius block in the +/- xyz around the current location. (this is unlike run/runone where the command is run at world spawn or 0/0 depending on the dimension).
