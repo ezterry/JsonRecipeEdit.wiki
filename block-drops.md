@@ -91,3 +91,32 @@ When you break dirt drop sand 100% of the time, but only drop dirt 40% of the ti
   }
 ]
 ```
+
+Make iron drop like a gen (nuggets+exp when broken without silk touch, ore with):
+```json
+[
+  {
+    "command": "block drops",
+    "block": "minecraft:iron_ore",
+    "droporiginal": false,
+    "exp": 10,
+    "dropone": false,
+    "fortunemultiplier": 1.4,
+    "drops": [
+      {
+        "item": ["minecraft:iron_nugget"],
+        "count": 1,
+        "weight": 3.81
+      }
+    ],
+    "silkdropone": true,
+    "silktouch": [
+      {
+        "item": ["minecraft:iron_ore"],
+        "count": 1,
+        "weight": 1
+      }
+    ]
+  }
+]
+```
