@@ -43,23 +43,47 @@ Here are some example scripts (config/jsonrecipeedit.json) to help you get start
 
 The current commands built into JsonRecipeEdit
 
-* [include](include) - Include, and evaluate, an additional Json Script
-* [delete recipe](delete-recipe) - remove a crafting recipe
-* [shaped recipe](shaped-recipe) - add a new shaped crafting recipe
-* [shapeless recipe](shapeless-recipe) - add a new shapeless crafting recipe
-* [register ore](register-ore) - register (add) item(s) to a OreDictionary entry
-* [delete furnace](delete-furnace) - delete a furnace smelting recipe
-* [add furnace](add-furnace) - add a furnace smelting recipe
-* [block drops](block-drops) - Configure what blocks drop when a player breaks a block
-* [virtual command chain](virtual-command-chain) - run virtual command block chains
 * [add fuel item](add-fuel-item) - make an item a furnace fuel
+* [add furnace](add-furnace) - add a furnace smelting recipe
+* [anvil craft recipe](anvil-craft-recipe) - add a crafting recipe to the anvil
+* [batch update](batch-update) - update specific items settings in bulk
+* [block drops](block-drops) - Configure what blocks drop when a player breaks a block
+* [delete furnace](delete-furnace) - delete a furnace smelting recipe
+* [delete recipe](delete-recipe) - remove a crafting recipe
 * [edit block](edit-block) - Edit the properties of an in game block
 * [edit item](edit-item) - Edit the properties of an in game item
-* [batch update](batch-update) - update specific items settings in bulk
-* [anvil craft recipe](anvil-craft-recipe) - add a crafting recipe to the anvil
-* [tool crafting](tool-crafting) - Shapeless tool crafting (uses the tool durability)
 * [hide in jei](hide-in-jei) - hide an item form the JEI ingredient listing
+* [include](include) - Include, and evaluate, an additional Json Script
+* [register ore](register-ore) - register (add) item(s) to a OreDictionary entry
+* [shaped recipe](shaped-recipe) - add a new shaped crafting recipe
+* [shapeless recipe](shapeless-recipe) - add a new shapeless crafting recipe
+* [tool crafting](tool-crafting) - Shapeless tool crafting (uses the tool durability)
+* [virtual command chain](virtual-command-chain) - run virtual command block chains
 
+### Tinkers Construct Integration
+
+If tinkers construct is installed these additional commands are available
+
+* [tic remove drying](tic remove drying) - Remove a drying rack recipe
+* [tic add drying](tic add drying) - Add a drying rack recipe
+* [tic remove melting](tic remove melting) - remove a smeltery melting recipe
+* [tic add melting](tic add melting) - add a smeltery melting recipe
+* [tic remove table casting](tic remove table casting) - remove casting table recipe
+* [tic add table casting](tic add table casting) - add a casting table recipe
+* [tic add basin casting](tic add basin casting) - remove casting table recipe
+* [tic add basin casting](tic add basin casting) - add a casting table recipe
+* [tic remove alloy](tic remove alloy) - remove a smeltery alloy recipe
+* [tic remove alloy](tic remove alloy) - add a smeltery alloy recipe
+
+## Data Dumps
+
+As a debug tool you (someone with op/command permission) can run a data dump on some of the internal Minecraft structures.  Simply run the command  '/jsonRecipeEdit datadump <dataname>'
+
+Where dataname can be:
+* items - give information about the items currently in the game in datadump/items.csv
+* blocks - gives information about the blocks and blockstates in the game in datadumps/blocks.csv
+* fluids - gives information about all the forge registered fluids into datadump/fluids.csv
+* alloy (requires TiC to be installed) - give information about the Tinkers Construct alloy recipes.
 
 ## Where to Download
 
