@@ -3,7 +3,7 @@
 Remove a casting table recipe, note unlike most remove functions this requires the inputs to match rather than the output (this is due to a limitation in TiC's data structure for this recipe type)
 
 ## Template
-```json
+```
     [
       {
         "command": "tic remove table casting",
