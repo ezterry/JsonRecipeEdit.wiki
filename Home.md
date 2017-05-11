@@ -64,16 +64,16 @@ The current commands built into JsonRecipeEdit
 
 If tinkers construct is installed these additional commands are available
 
-* [tic remove drying](tic remove drying) - Remove a drying rack recipe
-* [tic add drying](tic add drying) - Add a drying rack recipe
-* [tic remove melting](tic remove melting) - remove a smeltery melting recipe
-* [tic add melting](tic add melting) - add a smeltery melting recipe
-* [tic remove table casting](tic remove table casting) - remove casting table recipe
-* [tic add table casting](tic add table casting) - add a casting table recipe
-* [tic add basin casting](tic add basin casting) - remove casting table recipe
-* [tic add basin casting](tic add basin casting) - add a casting table recipe
-* [tic remove alloy](tic remove alloy) - remove a smeltery alloy recipe
-* [tic remove alloy](tic remove alloy) - add a smeltery alloy recipe
+* [tic remove drying](tic-remove-drying) - Remove a drying rack recipe
+* [tic add drying](tic-add-drying) - Add a drying rack recipe
+* [tic remove melting](tic-remove-melting) - remove a smeltery melting recipe
+* [tic add melting](tic-add-melting) - add a smeltery melting recipe
+* [tic remove table casting](tic-remove-table-casting) - remove casting table recipe
+* [tic add table casting](tic-add-table-casting) - add a casting table recipe
+* [tic add basin casting](tic-add-basin-casting) - remove casting table recipe
+* [tic add basin casting](tic-add-basin-casting) - add a casting table recipe
+* [tic remove alloy](tic-remove-alloy) - remove a smeltery alloy recipe
+* [tic remove alloy](tic-remove-alloy) - add a smeltery alloy recipe
 
 ## Data Dumps
 
