@@ -70,10 +70,10 @@ If tinkers construct is installed these additional commands are available
 * [tic add melting](tic-add-melting) - add a smeltery melting recipe
 * [tic remove table casting](tic-remove-table-casting) - remove casting table recipe
 * [tic add table casting](tic-add-table-casting) - add a casting table recipe
-* [tic add basin casting](tic-add-basin-casting) - remove casting table recipe
+* [tic remove basin casting](tic-remove-basin-casting) - remove casting table recipe
 * [tic add basin casting](tic-add-basin-casting) - add a casting table recipe
 * [tic remove alloy](tic-remove-alloy) - remove a smeltery alloy recipe
-* [tic remove alloy](tic-remove-alloy) - add a smeltery alloy recipe
+* [tic add alloy](tic-add-alloy) - add a smeltery alloy recipe
 
 ## Data Dumps
 
