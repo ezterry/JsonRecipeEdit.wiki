@@ -79,16 +79,16 @@ If tinkers construct is installed these additional commands are available
 
 If actually additions is installed these additional commands are available
 
-* [aa remove crusher](aa-remove-crusher)
-* [aa add crusher](aa-add-crusher)
-* [aa remove ball of fur](aa-remove-ball of-fur)
-* [aa add ball of fur](aa-add-ball-of-fur)
-* [aa remove treasure loot](aa-remove-treasure-loot)
-* [aa add treasure loot](aa-add-treasure-loot)
-* [aa remove atomic reconstructor](aa-remove-atomic-reconstructor)
-* [aa add atomic reconstructor](aa-add-atomic-reconstructor)
-* [aa remove empowerer](aa-remove-empowerer)
-* [aa add empowerer](aa-add-empowerer)
+* [aa remove crusher](aa-remove-crusher) - Remove a recipe from the crusher
+* [aa add crusher](aa-add-crusher) - Add a recipe to the crusher
+* [aa remove ball of fur](aa-remove-ball-of-fur) - remove a item from the possible ball of fur list
+* [aa add ball of fur](aa-add-ball-of-fur) - add an item to get when a ball of fur is opened
+* [aa remove treasure loot](aa-remove-treasure-loot) - remove an items from the undersea loot
+* [aa add treasure loot](aa-add-treasure-loot) - add an item to the under sea loot
+* [aa remove atomic reconstructor](aa-remove-atomic-reconstructor) - remove a reconstructor recipe
+* [aa add atomic reconstructor](aa-add-atomic-reconstructor) - add a reconstructor recipe
+* [aa remove empowerer](aa-remove-empowerer) - remove an empowerer recipe
+* [aa add empowerer](aa-add-empowerer) - add an empowerer recipe
 
 ## Data Dumps
 
