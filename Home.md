@@ -75,6 +75,21 @@ If tinkers construct is installed these additional commands are available
 * [tic remove alloy](tic-remove-alloy) - remove a smeltery alloy recipe
 * [tic add alloy](tic-add-alloy) - add a smeltery alloy recipe
 
+### Actually Additions Integration
+
+If actually additions is installed these additional commands are available
+
+* [aa remove crusher]
+* [aa add crusher]
+* [aa remove ball of fur]
+* [aa add ball of fur]
+* [aa remove treasure loot]
+* [aa add treasure loot]
+* [aa remove atomic reconstructor]
+* [aa add atomic reconstructor]
+* [aa remove empowerer]
+* [aa add empowerer]
+
 ## Data Dumps
 
 As a debug tool you (someone with op/command permission) can run a data dump on some of the internal Minecraft structures.  Simply run the command  '/jsonRecipeEdit datadump <dataname>'
@@ -84,6 +99,8 @@ Where dataname can be:
 * blocks - gives information about the blocks and blockstates in the game in datadumps/blocks.csv
 * fluids - gives information about all the forge registered fluids into datadump/fluids.csv
 * alloy (requires TiC to be installed) - give information about the Tinkers Construct alloy recipes.
+* balloffur (requires actually additions) - give the possible ball of fur drops + chances
+* aatreasure (requires actually additions) - give the possible actually additions treasure drops + chances
 
 ## Where to Download
 
