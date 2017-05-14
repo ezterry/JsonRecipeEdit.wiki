@@ -7,7 +7,7 @@ Remove a recipe from the actually additions crusher
     [
       {
         "command": "aa remove crusher",
-        "item": ["<modid>:<itemname>",0]
+        "input": ["<modid>:<itemname>",0]
       }  
     ]
 ```
@@ -15,7 +15,7 @@ Remove a recipe from the actually additions crusher
 ## Description
 
 * command - (required) this specifies the command "aa remove crusher" 
-* item - (required) the item to be crushed (note this is the input item not either output option)
+* input - (required) the item to be crushed (note this is the input item not either output option)
 
 ## Example
 
