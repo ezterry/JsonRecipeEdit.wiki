@@ -1,6 +1,6 @@
-# Actually Additions Remove Item from the Ball of Fur
+# Actually Additions Add Item to the Ball of Fur
 
-This removes an item from being a possible return when a player right clicks a ball of fur.
+This adds an item to the list of possible returns when a player right clicks a ball of fur.
 
 ## Template
 ```json
