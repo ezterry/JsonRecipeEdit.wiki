@@ -79,16 +79,16 @@ If tinkers construct is installed these additional commands are available
 
 If actually additions is installed these additional commands are available
 
-* [aa remove crusher]
-* [aa add crusher]
-* [aa remove ball of fur]
-* [aa add ball of fur]
-* [aa remove treasure loot]
-* [aa add treasure loot]
-* [aa remove atomic reconstructor]
-* [aa add atomic reconstructor]
-* [aa remove empowerer]
-* [aa add empowerer]
+* [aa remove crusher](aa-remove-crusher)
+* [aa add crusher](aa-add-crusher)
+* [aa remove ball of fur](aa-remove-ball of-fur)
+* [aa add ball of fur](aa-add-ball-of-fur)
+* [aa remove treasure loot](aa-remove-treasure-loot)
+* [aa add treasure loot](aa-add-treasure-loot)
+* [aa remove atomic reconstructor](aa-remove-atomic-reconstructor)
+* [aa add atomic reconstructor](aa-add-atomic-reconstructor)
+* [aa remove empowerer](aa-remove-empowerer)
+* [aa add empowerer](aa-add-empowerer)
 
 ## Data Dumps
 
