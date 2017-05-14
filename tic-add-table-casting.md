@@ -1,22 +1,3 @@
-Skip to content
-This repository
-Search
-Pull requests
-Issues
-Gist
- @ezterry
- Sign out
- Unwatch 1
-  Star 1
- Fork 0 ezterry/JsonRecipeEdit
- Code  Issues 0  Pull requests 0  Projects 0  Wiki  Pulse  Graphs  Settings
- Delete Page Page History New Page
-Editing tic add melting
- 
-tic add melting
-Write  Preview
-h1 h2 h3      B i        Edit mode:  
-
 # Tinkers Construct Add Casting (table) Recipe
 
 Recipes from pouring fluids into a casting table (optionally with an item or cast in it)
