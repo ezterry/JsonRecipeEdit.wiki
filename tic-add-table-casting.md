@@ -67,10 +67,3 @@ Recipes from pouring fluids into a casting table (optionally with an item or cas
   }
 ]
 ```
-
-Edit Message
-
-Write a small message here explaining this change. (Optional)
-Save Page
-Contact GitHub API Training Shop Blog About
-© 2017 GitHub, Inc. Terms Privacy Security Status Help
